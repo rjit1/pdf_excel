@@ -1,0 +1,34 @@
+2025-09-13 13:34:03,710 [INFO] Log file: e:\pdf to excel\result\run-20250913-133403.log
+2025-09-13 13:34:03,725 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 13:34:03,725 [INFO] TEST_PAGE_LIMIT active: converting first 4 page(s)
+2025-09-13 13:34:05,289 [INFO] OCR: Processing page 1/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 13:34:05,289 [INFO] OCR: Processing page 2/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 13:34:05,291 [INFO] OCR: Processing page 3/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 13:34:05,293 [INFO] OCR: Processing page 4/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 13:34:08,211 [INFO] Gemini enqueue: page 1
+2025-09-13 13:34:08,213 [INFO] Gemini enqueue: page 2
+2025-09-13 13:34:08,214 [INFO] Gemini enqueue: page 3
+2025-09-13 13:34:08,216 [INFO] Gemini enqueue: page 4
+2025-09-13 13:34:35,227 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 13:34:35,228 [INFO] Gemini page 4: 8 rows
+2025-09-13 13:34:41,466 [INFO] Model gemini-2.5-pro succeeded with 7 rows
+2025-09-13 13:34:41,468 [INFO] Gemini page 2: 7 rows
+2025-09-13 13:34:44,027 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 13:34:44,031 [INFO] Gemini page 1: 8 rows
+2025-09-13 13:35:06,829 [INFO] Model gemini-2.5-pro succeeded with 22 rows
+2025-09-13 13:35:06,835 [INFO] Gemini page 3: 22 rows
+2025-09-13 13:35:06,865 [ERROR] Failed to process Pragyan_Abhyuday Hindi-2 Exercise Text.pdf: [Errno 13] Permission denied: 'e:\\pdf to excel\\result\\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx'
+Traceback (most recent call last):
+  File "e:\pdf to excel\script\main.py", line 504, in main
+    process_pdf(pdf_path, prompt_template)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 472, in process_pdf
+    write_rows_to_excel(SAMPLE_XLSX, out_xlsx, merged_rows)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 396, in write_rows_to_excel
+    copyfile(template_path, out_path)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\shutil.py", line 262, in copyfile
+    with open(dst, 'wb') as fdst:
+         ~~~~^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'e:\\pdf to excel\\result\\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx'

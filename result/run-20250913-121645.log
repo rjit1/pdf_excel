@@ -1,0 +1,90 @@
+2025-09-13 12:16:45,601 [INFO] Log file: e:\pdf to excel\result\run-20250913-121645.log
+2025-09-13 12:16:45,604 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,812 [INFO] OCR: Processing page 1/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,854 [INFO] OCR: Processing page 2/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,872 [INFO] OCR: Processing page 3/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,881 [INFO] OCR: Processing page 4/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,889 [INFO] OCR: Processing page 5/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,897 [INFO] OCR: Processing page 6/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,902 [INFO] OCR: Processing page 7/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:07,910 [INFO] OCR: Processing page 8/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,296 [INFO] OCR: Processing page 9/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,386 [INFO] OCR: Processing page 10/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,519 [INFO] OCR: Processing page 11/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,537 [INFO] OCR: Processing page 12/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,562 [INFO] OCR: Processing page 13/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,730 [INFO] OCR: Processing page 14/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,841 [INFO] OCR: Processing page 15/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:11,888 [INFO] OCR: Processing page 16/62 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:19:14,647 [ERROR] Failed to process Pragyan_Abhyuday Hindi-2 Exercise Text.pdf: tesseract is not installed or it's not in your PATH. See README file for more information.
+Traceback (most recent call last):
+  File "E:\pdf to excel\.venv\Lib\site-packages\pytesseract\pytesseract.py", line 275, in run_tesseract
+    proc = subprocess.Popen(cmd_args, **subprocess_args())
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1039, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\subprocess.py", line 1554, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "e:\pdf to excel\script\main.py", line 438, in main
+    process_pdf(pdf_path, prompt_template)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 365, in process_pdf
+    ocr_pages = pdf_pages_to_ocr_texts(pdf_path, dpi=300)
+  File "e:\pdf to excel\script\main.py", line 159, in pdf_pages_to_ocr_texts
+    for idx, text in ex.map(_ocr, list(enumerate(pages, start=1))):
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "e:\pdf to excel\script\main.py", line 155, in _ocr
+    return idx, ocr_image(img)
+                ~~~~~~~~~^^^^^
+  File "e:\pdf to excel\script\main.py", line 138, in ocr_image
+    text = pytesseract.image_to_string(processed, lang="hin+eng", config="--psm 6")
+  File "E:\pdf to excel\.venv\Lib\site-packages\pytesseract\pytesseract.py", line 486, in image_to_string
+    return {
+           ~
+    ...<2 lines>...
+        Output.STRING: lambda: run_and_get_output(*args),
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    }[output_type]()
+    ~~~~~~~~~~~~~~^^
+  File "E:\pdf to excel\.venv\Lib\site-packages\pytesseract\pytesseract.py", line 489, in <lambda>
+    Output.STRING: lambda: run_and_get_output(*args),
+                           ~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "E:\pdf to excel\.venv\Lib\site-packages\pytesseract\pytesseract.py", line 352, in run_and_get_output
+    run_tesseract(**kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "E:\pdf to excel\.venv\Lib\site-packages\pytesseract\pytesseract.py", line 280, in run_tesseract
+    raise TesseractNotFoundError()
+pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.

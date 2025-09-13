@@ -1,0 +1,40 @@
+2025-09-13 14:32:14,685 [INFO] Log file: e:\pdf to excel\result\run-20250913-143214.log
+2025-09-13 14:32:14,687 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:32:14,687 [INFO] TEST_PAGE_LIMIT active: converting first 4 page(s)
+2025-09-13 14:32:16,017 [INFO] OCR: Processing page 1/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:32:16,018 [INFO] OCR: Processing page 2/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:32:16,021 [INFO] OCR: Processing page 3/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:32:16,022 [INFO] OCR: Processing page 4/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:32:18,856 [ERROR] Failed to process Pragyan_Abhyuday Hindi-2 Exercise Text.pdf: bad character range \s-– at position 16
+Traceback (most recent call last):
+  File "e:\pdf to excel\script\main.py", line 721, in main
+    process_pdf(pdf_path, prompt_template)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 640, in process_pdf
+    chapter_map = build_chapter_map(ocr_pages)
+  File "e:\pdf to excel\script\main.py", line 508, in build_chapter_map
+    name = detect_title_candidate(text or "") or last_name
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 461, in detect_title_candidate
+    return polish_title(cand.strip("-– .|"))
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "e:\pdf to excel\script\main.py", line 434, in polish_title
+    name = re.sub(r"^[^\u0900-\u097F\s-–]+", "", name)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\__init__.py", line 208, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\__init__.py", line 350, in _compile
+    p = _compiler.compile(pattern, flags)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\_compiler.py", line 748, in compile
+    p = _parser.parse(p, flags)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py", line 980, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py", line 459, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                       not nested and not items))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\re\_parser.py", line 611, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.PatternError: bad character range \s-– at position 16

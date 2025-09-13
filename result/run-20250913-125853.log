@@ -1,0 +1,21 @@
+2025-09-13 12:58:53,396 [INFO] Log file: e:\pdf to excel\result\run-20250913-125853.log
+2025-09-13 12:58:53,397 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:58:53,397 [INFO] TEST_PAGE_LIMIT active: converting first 4 page(s)
+2025-09-13 12:58:54,364 [INFO] OCR: Processing page 1/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:58:54,365 [INFO] OCR: Processing page 2/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:58:54,365 [INFO] OCR: Processing page 3/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:58:54,366 [INFO] OCR: Processing page 4/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:58:57,062 [INFO] Gemini enqueue: page 1
+2025-09-13 12:58:57,064 [INFO] Gemini enqueue: page 2
+2025-09-13 12:58:57,066 [INFO] Gemini enqueue: page 3
+2025-09-13 12:58:57,068 [INFO] Gemini enqueue: page 4
+2025-09-13 12:59:27,585 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 12:59:27,586 [INFO] Gemini page 1: 8 rows
+2025-09-13 12:59:29,906 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 12:59:29,906 [INFO] Gemini page 4: 8 rows
+2025-09-13 12:59:30,566 [INFO] Model gemini-2.5-pro succeeded with 7 rows
+2025-09-13 12:59:30,567 [INFO] Gemini page 2: 7 rows
+2025-09-13 12:59:56,321 [INFO] Model gemini-2.5-pro succeeded with 22 rows
+2025-09-13 12:59:56,322 [INFO] Gemini page 3: 22 rows
+2025-09-13 12:59:56,464 [INFO] Excel write complete: e:\pdf to excel\result\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx, rows written: 45
+2025-09-13 12:59:56,465 [INFO] Saved result: e:\pdf to excel\result\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx

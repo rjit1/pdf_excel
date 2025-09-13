@@ -1,0 +1,29 @@
+2025-09-13 14:50:13,297 [INFO] Log file: e:\pdf to excel\result\run-20250913-145013.log
+2025-09-13 14:50:13,299 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:13,299 [INFO] TEST_PAGE_LIMIT active: converting first 6 page(s)
+2025-09-13 14:50:15,317 [INFO] OCR: Processing page 1/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:15,319 [INFO] OCR: Processing page 2/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:15,319 [INFO] OCR: Processing page 3/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:15,320 [INFO] OCR: Processing page 4/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:15,320 [INFO] OCR: Processing page 5/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:15,321 [INFO] OCR: Processing page 6/6 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 14:50:19,865 [INFO] Gemini enqueue: page 1
+2025-09-13 14:50:19,866 [INFO] Gemini enqueue: page 2
+2025-09-13 14:50:19,868 [INFO] Gemini enqueue: page 3
+2025-09-13 14:50:19,869 [INFO] Gemini enqueue: page 4
+2025-09-13 14:50:19,870 [INFO] Gemini enqueue: page 5
+2025-09-13 14:50:19,870 [INFO] Gemini enqueue: page 6
+2025-09-13 14:50:48,941 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 14:50:48,941 [INFO] Gemini page 1: 8 rows
+2025-09-13 14:50:55,901 [INFO] Model gemini-2.5-pro succeeded with 8 rows
+2025-09-13 14:50:55,902 [INFO] Gemini page 4: 8 rows
+2025-09-13 14:50:57,436 [INFO] Model gemini-2.5-pro succeeded with 11 rows
+2025-09-13 14:50:57,437 [INFO] Gemini page 5: 11 rows
+2025-09-13 14:51:03,673 [INFO] Model gemini-2.5-pro succeeded with 19 rows
+2025-09-13 14:51:03,674 [INFO] Gemini page 6: 19 rows
+2025-09-13 14:51:14,949 [INFO] Model gemini-2.5-pro succeeded with 7 rows
+2025-09-13 14:51:14,951 [INFO] Gemini page 2: 7 rows
+2025-09-13 14:51:46,378 [INFO] Model gemini-2.5-pro succeeded with 22 rows
+2025-09-13 14:51:46,379 [INFO] Gemini page 3: 22 rows
+2025-09-13 14:51:46,514 [INFO] Excel write complete: e:\pdf to excel\result\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx, rows written: 75
+2025-09-13 14:51:46,515 [INFO] Saved result: e:\pdf to excel\result\Pragyan_Abhyuday Hindi-2 Exercise Text_result.xlsx

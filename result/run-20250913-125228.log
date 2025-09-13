@@ -1,0 +1,11 @@
+2025-09-13 12:52:28,335 [INFO] Log file: e:\pdf to excel\result\run-20250913-125228.log
+2025-09-13 12:52:28,338 [INFO] Processing PDF: Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:52:28,338 [INFO] TEST_PAGE_LIMIT active: converting first 4 page(s)
+2025-09-13 12:52:30,118 [INFO] OCR: Processing page 1/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:52:30,122 [INFO] OCR: Processing page 2/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:52:30,124 [INFO] OCR: Processing page 3/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:52:30,125 [INFO] OCR: Processing page 4/4 for Pragyan_Abhyuday Hindi-2 Exercise Text.pdf
+2025-09-13 12:52:33,792 [INFO] Gemini enqueue: page 1
+2025-09-13 12:52:33,795 [INFO] Gemini enqueue: page 2
+2025-09-13 12:52:33,796 [INFO] Gemini enqueue: page 3
+2025-09-13 12:52:33,798 [INFO] Gemini enqueue: page 4

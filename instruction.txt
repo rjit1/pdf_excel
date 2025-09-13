@@ -1,0 +1,204 @@
+==============================
+📘 DATA ENTRY INSTRUCTION MANUAL
+==============================
+
+This file explains how to extract questions from Hindi textbook PDF pages 
+and enter them into the Excel template (Sample.xlsx) under the "Question" sheet.
+
+The goal: maintain data in a consistent, accurate format, ready for automation.
+
+---
+
+📂 1. What the PDF pages may contain
+-----------------------------------
+- **Chapter headings** (e.g., "अध्याय 1 – बाल श्रम")
+- **Question headers (instructions)** (e.g., "रिक्त स्थान भरिए-", "सही मिलान करो-")
+- **Different question types** (Fill in the Blank, Match, MCQ, etc.)
+- **Options** (for MCQ, Match, Circle, etc.)
+- **Activity sections** at the end of each chapter (⚠️ must NOT be added in Excel)
+- **Images** (rare; always ignore image-based questions in this workflow)
+
+---
+
+📊 2. Excel Schema
+------------------
+Each row = 1 question (or 1 match pair).
+
+Columns to fill:
+- S No. → running number
+- CATEGORY CODE → leave blank
+- CHAPTER CODE → "Ch-<number>" (e.g., Ch-1)
+- QUESTION TYPE CODE → numeric code from list below
+- QUESTION → Hindi question text
+- QUESTION HEADER → Instruction text (e.g., "रिक्त स्थान भरिए-")
+- Activity type → same number for all rows in same exercise; increment when a new instruction starts
+
+Columns always blank:
+- CATEGORY CODE
+- QUESTION IMG
+- *_IMG columns
+- ANSWER
+- ANSWER IMAGE
+
+STATUS column:
+- Always 0 (not verified yet)
+
+---
+
+🔢 3. Question Type Codes and Rules
+-----------------------------------
+
+### 3.1 Fill in the Blank (5024)
+- QUESTION: full sentence with "____".
+- QUESTION HEADER: "रिक्त स्थान भरिए-"
+- Options: none
+- Each blank = one row
+- Example:
+  PDF: "बच्चे ____ में काम कर रहे हैं।"
+  Excel row:
+    QUESTION = "बच्चे ____ में काम कर रहे हैं।"
+    QUESTION TYPE CODE = 5024
+
+---
+
+### 3.2 Circle the Following (5055)
+- QUESTION: text to circle
+- QUESTION HEADER: "निम्नलिखित पर गोला लगाइए-"
+- If PDF lists items separately → put into FIRST..FORTH OPTION
+- Example:
+  PDF:
+    "निम्नलिखित पर गोला लगाइए-
+     (क) राम
+     (ख) मोहन
+     (ग) श्याम"
+  Excel row:
+    QUESTION = ""
+    FIRST OPTION = "राम"
+    SECOND OPTION = "मोहन"
+    THIRD OPTION = "श्याम"
+    QUESTION TYPE CODE = 5055
+
+---
+
+### 3.3 Underline the Following (6607)
+- QUESTION: sentence to underline
+- QUESTION HEADER: "निम्नलिखित को रेखांकित कीजिए-"
+- Options not required
+- Example:
+  PDF: "भारत की राजधानी दिल्ली है।"
+  Excel row:
+    QUESTION = "भारत की राजधानी दिल्ली है।"
+    QUESTION TYPE CODE = 6607
+
+---
+
+### 3.4 Match the Following (9185)
+- Each pair = one row
+- QUESTION = left-side item
+- FIRST OPTION = matching right-side item
+- QUESTION HEADER: "सही मिलान करो-"
+- All rows for one match exercise share same Activity type
+- Example:
+  PDF:
+    "सही मिलान करो-
+     (क) सूरज → प्रकाश
+     (ख) चंद्रमा → चाँदनी"
+  Excel rows:
+    Row 1: QUESTION = "सूरज", FIRST OPTION = "प्रकाश"
+    Row 2: QUESTION = "चंद्रमा", FIRST OPTION = "चाँदनी"
+    QUESTION TYPE CODE = 9185
+
+---
+
+### 3.5 Multiple Choice Questions (2689)
+- QUESTION = main question
+- FIRST..FORTH OPTION = options
+- QUESTION HEADER = "सही उत्तर चुनिए-"
+- Example:
+  PDF:
+    "भारत की राजधानी क्या है?
+     (क) मुंबई
+     (ख) दिल्ली
+     (ग) कोलकाता
+     (घ) चेन्नई"
+  Excel row:
+    QUESTION = "भारत की राजधानी क्या है?"
+    FIRST OPTION = "मुंबई"
+    SECOND OPTION = "दिल्ली"
+    THIRD OPTION = "कोलकाता"
+    FORTH OPTION = "चेन्नई"
+    QUESTION TYPE CODE = 2689
+
+---
+
+### 3.6 True and False (6428)
+- QUESTION = statement
+- QUESTION HEADER = "सही कथन पर (✓) तथा गलत कथन पर (X) का चिह्न लगाइए-"
+- Example:
+  PDF: "सूरज पश्चिम से उगता है।"
+  Excel row:
+    QUESTION = "सूरज पश्चिम से उगता है।"
+    QUESTION TYPE CODE = 6428
+
+---
+
+### 3.7 Short Answer Type (9387)
+- QUESTION = short factual question
+- QUESTION HEADER = "लघु उत्तरीय प्रश्न"
+- Example:
+  PDF: "भारत के प्रधानमंत्री कौन हैं?"
+  Excel row:
+    QUESTION = "भारत के प्रधानमंत्री कौन हैं?"
+    QUESTION TYPE CODE = 9387
+
+---
+
+### 3.8 Long Answer Type (3169)
+- QUESTION = long descriptive question
+- QUESTION HEADER = "दीर्घ उत्तरीय प्रश्न"
+- Example:
+  PDF: "गंगा नदी का महत्व समझाइए।"
+  Excel row:
+    QUESTION = "गंगा नदी का महत्व समझाइए।"
+    QUESTION TYPE CODE = 3169
+
+---
+
+### 3.9 Very Short Answer Type (8439)
+- QUESTION = very short one-line question
+- QUESTION HEADER = "अतिलघु उत्तरीय प्रश्न"
+- Example:
+  PDF: "भारत का राष्ट्रीय पशु कौन है?"
+  Excel row:
+    QUESTION = "भारत का राष्ट्रीय पशु कौन है?"
+    QUESTION TYPE CODE = 8439
+
+---
+
+### 3.10 Miscellaneous (9371)
+- Use for questions that do not match other categories
+- QUESTION = text as-is
+- QUESTION HEADER = whatever instruction given
+- QUESTION TYPE CODE = 9371
+
+---
+
+🚫 4. Do Not Add
+---------------
+- Do not enter "Activity" exercises from PDF.
+- Do not enter any answers.
+- Do not invent text.
+
+---
+
+✅ 5. Key Rules Recap
+---------------------
+- One question = one row
+- Each exercise header = new Activity type
+- QUESTION HEADER = instruction line
+- Always leave answers blank
+- Always skip activity content
+
+---
+
+END OF INSTRUCTIONS
